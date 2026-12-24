@@ -34,6 +34,7 @@ Scannen und auswerten läuft in der App. Im Dexware-Dashboard am Computer findes
 - Erinnert mich DokuDex an Fristen? Ja. Erkennt die KI eine Frist mit Datum, etwa die Fälligkeit einer Rechnung, fragt DokuDex, ob du drei Tage vorher erinnert werden willst.
 - Wie lange muss ich Rechnungen und Geschäftsunterlagen aufbewahren? In Deutschland je nach Art 10, 8 oder 6 Jahre: Handelsbücher und Jahresabschlüsse 10, Rechnungen und Buchungsbelege 8, Geschäftsbriefe 6 Jahre, jeweils ab Ende des Kalenderjahres.
 - Kann ich mein Archiv auch am Computer durchsuchen? Ja, im Dexware-Dashboard: Archiv, KI-Analysen und Fristen im Browser.
+- In welchen Sprachen gibt es DokuDex? In 14 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch und Dänisch.
 - Wo werden meine Dokumente gespeichert? Ohne Konto bleiben deine Dokumente auf dem Gerät. Mit Konto werden sie zusätzlich gesichert, nachzulesen in der Datenschutzerklärung.
 - Ersetzt DokuDex eine Rechts- oder Steuerberatung? Nein. DokuDex erklärt verständlich, was in einem Dokument steht und was zu tun ist. Bei rechtlichen oder steuerlichen Entscheidungen hilft das beim Einordnen, die Beratung ersetzt es nicht.
 - Alle Antworten: https://dokudex.dexware.app/#faq
